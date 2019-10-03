@@ -19,4 +19,4 @@
 
 
 ## Организация работы
-Работа в компании строится на основе методологии Agile. Основные правила описаны в документе [Data Prime memorandum](https://github.com/data-prime/data-prime.github.io/wiki/Data-Prime-memorandum)
+Работа в компании строится на основе методологии Agile. Основные правила описаны в документе [Memorandum](https://github.com/data-prime/data-prime.github.io/wiki/Memorandum)
