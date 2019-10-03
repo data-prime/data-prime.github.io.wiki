@@ -19,4 +19,7 @@
 
 
 ## Организация работы
-Работа в компании строится на основе методологии Agile. Основные правила описаны в документе [Memorandum](https://github.com/data-prime/data-prime.github.io/wiki/Memorandum)
+Работа в компании строится на основе методологии Agile. Основные правила описаны в документе [Memorandum](https://github.com/data-prime/data-prime.github.io/wiki/Memorandum).
+
+## Профессиональное развитие
+Каждый сотрудник оценивается по квалификационной сетке и дальше для него выстраивается персональный план развития. Профессиональный рост напрямую связан с денежным вознаграждением, что описано в документе [Skills & pay](https://github.com/data-prime/data-prime.github.io/wiki/Skills-&-pay)
